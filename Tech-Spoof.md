@@ -35,7 +35,7 @@ Both isn't required, just pick one
 ```php
 header("X-Powered-By: Next.js");
 ```
-**JS
+**JavaScript**
 ```js
 var __NEXT_DATA__ = ""
 ```

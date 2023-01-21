@@ -1,7 +1,8 @@
-# Welcome To Chokun's Wappalizer Spoof
-
+# Welcome To Chokun's Tech Stack Spoof
+This Will Guide you on how to make a Technology Stack extension think you're running a software you don't actually have
 ## PHP
 ### ChokunPlayZ "cSetCookie" Func
+This is REQUIRED for any set cookie function
 ```php
 function cSetCookie($name, $value)
 {

@@ -17,7 +17,7 @@ function cSetCookie($name, $value)
 
 ## Languages
 
-### Most Languages Are inhareted from a Web Framework or Libaries, please use Control+F to find what you're looking for
+**Most Languages Are inhareted from a Web Framework or Libaries, please use `Control+F` to find what you're looking for**
 
 ### Java
 ```php

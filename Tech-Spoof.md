@@ -40,26 +40,31 @@ var __NEXT_DATA__ = ""
 ```
 
 ### Laravel
+#### PHP
 ```php
 cSetCookie('laravel_session', 'PHP NO1');
 ```
 
 ### Codeignator
+#### PHP
 ```php
 cSetCookie('ci_session', 'PHP NO1');
 ```
 
 ### ASP.NET
+#### PHP
 ```php
 cSetCookie('ASP.NET_SessionId', 'DOTNETSUCKS');
 ```
 
 ### Ruby On Rails
+#### JavaScript
 ```js
 function ReactOnRails() {}
 ```
 
 ### Angular
+#### JavaScript
 ```js
 var ng = {
     coreTokens: "",
@@ -68,6 +73,7 @@ var ng = {
 ```
 
 ### Meteor and MongoDB
+#### JavaScript
 ```js
 function Meteor() {}
 ```
@@ -77,16 +83,19 @@ function Meteor() {}
 ## PaaS (Platform as a Service)
 
 ### Amazon AWS
+#### PHP
 ```php
 header("x-amz-err-code: 0");
 ```
 
 ### Firebase
+#### PHP
 ```php
 header("vary: x-fh-requested-host");
 ```
 
 ### Github Pages
+#### PHP
 ```php
 header("X-GitHub-Request-Id: 00");
 ```
@@ -96,16 +105,19 @@ header("X-GitHub-Request-Id: 00");
 ## DevOps Platform
 
 ### Pantheon (PHP, Nginx, MariaDB, Fastly)
+#### PHP
 ```php
 header("x-pantheon-styx-hostname: sukmydick.chokunplayz.local");
 ```
 
 ### GitLab
+#### PHP
 ```php
 cSetCookie('_gitlab_session', '.');
 ```
 
 ### BitBucket
+#### JavaScript
 ```js
 function bitbucket() {}
 ```
@@ -113,6 +125,7 @@ function bitbucket() {}
 ## Issue Trackers, Monitoring
 
 ### Vigil (Rust/Docker)
+#### HTML
 ```html
 <p>
     <a href="http://github.com/valeriansaliou/vigil">Vigil</a>
@@ -120,6 +133,7 @@ function bitbucket() {}
 ```
 
 ### Jira
+#### JavaScript
 ```js
 var jira = {
    id: "."
@@ -131,21 +145,25 @@ var jira = {
 ## CMS (Content Management System)
 
 ### Joomla
+#### JavaScript
 ```js
 function Joomla() {}
 ```
 
 ### Drupal
+#### JavaScript
 ```js
 function Drupal() {}
 ```
 
 ### Wordpress
+#### JavaScript
 ```js
 var wp_username = "."
 ```
 
 ### Yoast SEO (Wordpress, PHP)
+#### HTML
 ```html
 <script type="application/ld+json" class="yoast-schema-graph"></script>
 ```
@@ -153,21 +171,25 @@ var wp_username = "."
 ## Security (Captcha and WAPs)
 
 ### Turnstile
+#### JavaScript
 ```js
 function turnstile() {}
 ```
 
 ### reCaptcha
+#### JavaScript
 ```js
 function recaptcha() {}
 ```
 
 ### hCaptcha
+#### JavaScript
 ```js
 function hcaptchaOnLoad() {}
 ```
 
 ### Akami Bot Manager (Akamai CDN)
+#### PHP
 ```php
 cSetCookie('ak_bmsc', '.');
 ```
@@ -175,11 +197,14 @@ cSetCookie('ak_bmsc', '.');
 ## CSS Framework
 
 ### Tailwind
+#### JavaScript
 ```js
 function tailwind() {}
 ```
 
 ### Bootstrap
+#### JavaScript
+You Can Also customize the version! just change the number
 ```js
 var bootstrap = {
     Alert: {
@@ -189,6 +214,8 @@ var bootstrap = {
 ```
 
 ### Bulma
+#### JavaScript
+You Can Also customize the version! just change the number
 ```js
 var Bulma = {
     VERSION: "version: 0"
@@ -200,11 +227,13 @@ var Bulma = {
 ## eCommerce
 
 ### Shopify
+#### PHP
 ```php
 cSetCookie('_shopify_s', '.');
 ```
 
 ### Stripe
+#### PHP
 ```php
 cSetCookie('__stripe_mid', '.');
 ```
@@ -214,11 +243,13 @@ cSetCookie('__stripe_mid', '.');
 ## Editor
 
 ### Adobe Dreamweaver
+#### JavaScript
 ```js
 function MM_preloadImages() {}
 ```
 
 ### Microsoft Word
+#### HTML
 ```html
 <div xmlns:w="urn:schemas-microsoft-com:office:word">
     <w:WordDocument>
@@ -229,6 +260,7 @@ function MM_preloadImages() {}
 ### Microsoft PowerPoint
 (DO NOT REMOVE COMMENT) REPEAT DO NOT REMOVE THE COMMENT OR IT WONT WORK
 COPY PASTE IT AS-IS
+#### HTML
 ```html
 <!-- <div xmlns:w="urn:schemas-microsoft-com:office:powerpoint">
     <link rel="Presentation-XML" href="sitemap.xml">
@@ -242,6 +274,7 @@ COPY PASTE IT AS-IS
 ```
 
 ### Microsoft Excel
+#### HTML
 ```html
 <div xmlns:w="urn:schemas-microsoft-com:office:excel">
     <!-- START OF OUTPUT FROM EXCEL PUBLISH AS WEB PAGE WIZARD -->

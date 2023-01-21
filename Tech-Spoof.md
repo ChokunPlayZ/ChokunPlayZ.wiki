@@ -39,7 +39,7 @@ header("X-Powered-By: Next.js");
 ```js
 var __NEXT_DATA__ = ""
 ```
-
+---
 ### Laravel
 #### PHP
 ```php

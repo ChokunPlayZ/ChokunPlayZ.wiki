@@ -1,7 +1,5 @@
 # Welcome To Chokun's Wappalizer Spoof
 
-***
-
 ## PHP
 ### ChokunPlayZ "cSetCookie" Func
 ```php
@@ -64,39 +62,51 @@ cSetCookie('__stripe_mid', '.');
 ```php
 cSetCookie('ak_bmsc', '.');
 ```
+
+***
+
 ## JS Section
+
 ### Adobe Dreamweaver
 ```js
 function MM_preloadImages() {}
 ```
+
 ### Nuxt.js
 ```js
 function $nuxt() {}
 ```
+
 ### Ruby On Rails
 ```js
 function ReactOnRails() {}
 ```
+
 ### Joomla
 ```js
 function Joomla() {}
 ```
+
 ### Turnstile
 ```js
 function turnstile() {}
 ```
+
 ### reCaptcha
 ```js
 function recaptcha() {}
 ```
+
 ### hCaptcha
 ```js
 function hcaptchaOnLoad() {}
 ```
+
 ### Tailwind
 ```js
 function tailwind() {}
 ```
+
 ### Bootstrap
 ```js
 var bootstrap = {
@@ -105,30 +115,36 @@ var bootstrap = {
     }
 }
 ```
+
 ### Bulma
 ```js
 var Bulma = {
     VERSION: "version: 0"
 }
 ```
+
 ### Drupal
 ```js
 function Drupal() {}
 ```
+
 ### Meteor and MongoDB
 ```js
 function Meteor() {}
 ```
+
 ### BitBucket
 ```js
 function bitbucket() {}
 ```
+
 ### Jira
 ```js
 var jira = {
    id: "."
 }
 ```
+
 ### Angular
 ```js
 var ng = {
@@ -136,6 +152,8 @@ var ng = {
     probe: ""
 }
 ```
+
+***
 ## HTML Section
 
 ### Microsoft Word

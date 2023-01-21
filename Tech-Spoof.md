@@ -30,7 +30,7 @@ cSetCookie('JSESSIONID', '.');
 ## Web Frameworks
 
 ### Next.js
-Both isn't required, just pick one
+Both isn't required, just pick one\n
 **PHP**
 ```php
 header("X-Powered-By: Next.js");

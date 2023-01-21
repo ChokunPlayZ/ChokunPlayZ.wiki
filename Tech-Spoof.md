@@ -1,6 +1,7 @@
 # Welcome To Chokun's Tech Stack Spoof
 This Will Guide you on how to make a Technology Stack extension think you're running a software you don't actually have
 ## PHP
+Drop this into your PHP code and it should trick the externsion to think you're running a technology
 ### ChokunPlayZ "cSetCookie" Func
 This is REQUIRED for any set cookie function
 ```php
@@ -11,54 +12,67 @@ function cSetCookie($name, $value)
     }
 }
 ```
+
 ### Next.js
 ```php
 header("X-Powered-By: Next.js");
 ```
+
 ### Amazon AWS
 ```php
 header("x-amz-err-code: 0");
 ```
+
 ### Firebase
 ```php
 header("vary: x-fh-requested-host");
 ```
+
 ### Github Pages
 ```php
 header("X-GitHub-Request-Id: 00");
 ```
+
 ### Pantheon (PHP, Nginx, MariaDB, Fastly)
 ```php
 header("x-pantheon-styx-hostname: sukmydick.chokunplayz.local");
 ```
+
 ### Laravel
 ```php
 cSetCookie('laravel_session', 'PHP NO1');
 ```
+
 ### Codeignator
 ```php
 cSetCookie('ci_session', 'PHP NO1');
 ```
+
 ### ASP.NET
 ```php
 cSetCookie('ASP.NET_SessionId', 'DOTNETSUCKS');
 ```
+
 ### Java
 ```php
 cSetCookie('JSESSIONID', '.');
 ```
+
 ### GitLab
 ```php
 cSetCookie('_gitlab_session', '.');
 ```
+
 ### Shopify
 ```php
 cSetCookie('_shopify_s', '.');
 ```
+
 ### Stripe
 ```php
 cSetCookie('__stripe_mid', '.');
 ```
+
 ### Akami Bot Manager (Akamai CDN)
 ```php
 cSetCookie('ak_bmsc', '.');
@@ -154,8 +168,14 @@ var ng = {
 }
 ```
 
+### Wordpress
+```js
+var wp_username = "."
+```
+
 ***
 ## HTML Section
+Drop this into any part of your body tag and a technology should show up
 
 ### Microsoft Word
 ```html
@@ -165,7 +185,9 @@ var ng = {
 </div>
 ```
 
-### Microsoft PowerPoint (DO NOT REMOVE COMMENT)
+### Microsoft PowerPoint
+(DO NOT REMOVE COMMENT) REPEAT DO NOT REMOVE THE COMMENT OR IT WONT WORK
+COPY PASTE IT AS-IS
 ```html
 <!-- <div xmlns:w="urn:schemas-microsoft-com:office:powerpoint">
     <link rel="Presentation-XML" href="sitemap.xml">
@@ -192,4 +214,9 @@ var ng = {
 <p>
     <a href="http://github.com/valeriansaliou/vigil">Vigil</a>
 </p>
+```
+
+### Yoast SEO (Wordpress, PHP)
+```html
+<script type="application/ld+json" class="yoast-schema-graph"></script>
 ```

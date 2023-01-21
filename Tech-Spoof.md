@@ -1,9 +1,9 @@
 # Welcome To Chokun's Tech Stack Spoof
 This Will Guide you on how to make a Technology Stack extension think you're running a software you don't actually have
-## PHP
-Drop this into your PHP code and it should trick the externsion to think you're running a technology
+
+## More Info
 ### ChokunPlayZ "cSetCookie" Func
-This is REQUIRED for any set cookie function
+This is REQUIRED for any PHP set cookie function
 ```php
 function cSetCookie($name, $value)
 {
@@ -13,32 +13,30 @@ function cSetCookie($name, $value)
 }
 ```
 
+***
+
+## Languages
+
+### Most Languages Are inhareted from a Web Framework or Libaries, please use Control+F to find what you're looking for
+
+### Java
+```php
+cSetCookie('JSESSIONID', '.');
+```
+
+***
+
+## Web Frameworks
+
 ### Next.js
+Both isn't required, just pick one
+#### PHP
 ```php
 header("X-Powered-By: Next.js");
 ```
+#### JS
 ```js
 var __NEXT_DATA__ = ""
-```
-
-### Amazon AWS
-```php
-header("x-amz-err-code: 0");
-```
-
-### Firebase
-```php
-header("vary: x-fh-requested-host");
-```
-
-### Github Pages
-```php
-header("X-GitHub-Request-Id: 00");
-```
-
-### Pantheon (PHP, Nginx, MariaDB, Fastly)
-```php
-header("x-pantheon-styx-hostname: sukmydick.chokunplayz.local");
 ```
 
 ### Laravel
@@ -56,9 +54,50 @@ cSetCookie('ci_session', 'PHP NO1');
 cSetCookie('ASP.NET_SessionId', 'DOTNETSUCKS');
 ```
 
-### Java
+### Ruby On Rails
+```js
+function ReactOnRails() {}
+```
+
+### Angular
+```js
+var ng = {
+    coreTokens: "",
+    probe: ""
+}
+```
+
+### Meteor and MongoDB
+```js
+function Meteor() {}
+```
+
+***
+
+## PaaS (Platform as a Service)
+
+### Amazon AWS
 ```php
-cSetCookie('JSESSIONID', '.');
+header("x-amz-err-code: 0");
+```
+
+### Firebase
+```php
+header("vary: x-fh-requested-host");
+```
+
+### Github Pages
+```php
+header("X-GitHub-Request-Id: 00");
+```
+
+***
+
+## DevOps Platform
+
+### Pantheon (PHP, Nginx, MariaDB, Fastly)
+```php
+header("x-pantheon-styx-hostname: sukmydick.chokunplayz.local");
 ```
 
 ### GitLab
@@ -66,44 +105,52 @@ cSetCookie('JSESSIONID', '.');
 cSetCookie('_gitlab_session', '.');
 ```
 
-### Shopify
-```php
-cSetCookie('_shopify_s', '.');
+### BitBucket
+```js
+function bitbucket() {}
 ```
 
-### Stripe
-```php
-cSetCookie('__stripe_mid', '.');
+## Issue Trackers, Monitoring
+
+### Vigil (Rust/Docker)
+```html
+<p>
+    <a href="http://github.com/valeriansaliou/vigil">Vigil</a>
+</p>
 ```
 
-### Akami Bot Manager (Akamai CDN)
-```php
-cSetCookie('ak_bmsc', '.');
+### Jira
+```js
+var jira = {
+   id: "."
+}
 ```
 
 ***
 
-## JS Section
-
-### Adobe Dreamweaver
-```js
-function MM_preloadImages() {}
-```
-
-### Nuxt.js
-```js
-function $nuxt() {}
-```
-
-### Ruby On Rails
-```js
-function ReactOnRails() {}
-```
+## CMS (Content Management System)
 
 ### Joomla
 ```js
 function Joomla() {}
 ```
+
+### Drupal
+```js
+function Drupal() {}
+```
+
+### Wordpress
+```js
+var wp_username = "."
+```
+
+### Yoast SEO (Wordpress, PHP)
+```html
+<script type="application/ld+json" class="yoast-schema-graph"></script>
+```
+
+## Security (Captcha and WAPs)
 
 ### Turnstile
 ```js
@@ -119,6 +166,13 @@ function recaptcha() {}
 ```js
 function hcaptchaOnLoad() {}
 ```
+
+### Akami Bot Manager (Akamai CDN)
+```php
+cSetCookie('ak_bmsc', '.');
+```
+
+## CSS Framework
 
 ### Tailwind
 ```js
@@ -141,44 +195,28 @@ var Bulma = {
 }
 ```
 
-### Drupal
-```js
-function Drupal() {}
+***
+
+## eCommerce
+
+### Shopify
+```php
+cSetCookie('_shopify_s', '.');
 ```
 
-### Meteor and MongoDB
-```js
-function Meteor() {}
-```
-
-### BitBucket
-```js
-function bitbucket() {}
-```
-
-### Jira
-```js
-var jira = {
-   id: "."
-}
-```
-
-### Angular
-```js
-var ng = {
-    coreTokens: "",
-    probe: ""
-}
-```
-
-### Wordpress
-```js
-var wp_username = "."
+### Stripe
+```php
+cSetCookie('__stripe_mid', '.');
 ```
 
 ***
-## HTML Section
-Drop this into any part of your body tag and a technology should show up
+
+## Editor
+
+### Adobe Dreamweaver
+```js
+function MM_preloadImages() {}
+```
 
 ### Microsoft Word
 ```html
@@ -210,16 +248,4 @@ COPY PASTE IT AS-IS
     <!-- END OF OUTPUT FROM EXCEL PUBLISH AS WEB PAGE WIZARD -->
     <div x:publishsource="Excel"></div>
 </div>
-```
-
-### Vigil (Rust/Docker)
-```html
-<p>
-    <a href="http://github.com/valeriansaliou/vigil">Vigil</a>
-</p>
-```
-
-### Yoast SEO (Wordpress, PHP)
-```html
-<script type="application/ld+json" class="yoast-schema-graph"></script>
 ```

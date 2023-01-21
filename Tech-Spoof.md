@@ -20,7 +20,7 @@ function cSetCookie($name, $value)
 **Most Languages Are inhareted from a Web Framework or Libaries, please use `Control+F` to find what you're looking for**
 
 ### Java
-#### PHP:
+**PHP**:
 ```php
 cSetCookie('JSESSIONID', '.');
 ```
@@ -31,44 +31,44 @@ cSetCookie('JSESSIONID', '.');
 
 ### Next.js
 Both isn't required, just pick one
-#### PHP
+**PHP**
 ```php
 header("X-Powered-By: Next.js");
 ```
-#### JS
+**JS
 ```js
 var __NEXT_DATA__ = ""
 ```
 ---
 ### Laravel
-#### PHP
+**PHP**
 ```php
 cSetCookie('laravel_session', 'PHP NO1');
 ```
 ---
 
 ### Codeignator
-#### PHP
+**PHP**
 ```php
 cSetCookie('ci_session', 'PHP NO1');
 ```
 ---
 
 ### ASP.NET
-#### PHP
+**PHP**
 ```php
 cSetCookie('ASP.NET_SessionId', 'DOTNETSUCKS');
 ```
 ---
 
 ### Ruby On Rails
-#### JavaScript
+**JavaScript**
 ```js
 function ReactOnRails() {}
 ```
 ---
 ### Angular
-#### JavaScript
+**JavaScript**
 ```js
 var ng = {
     coreTokens: "",
@@ -77,7 +77,7 @@ var ng = {
 ```
 ---
 ### Meteor and MongoDB
-#### JavaScript
+**JavaScript**
 ```js
 function Meteor() {}
 ```
@@ -86,19 +86,19 @@ function Meteor() {}
 ## PaaS (Platform as a Service)
 
 ### Amazon AWS
-#### PHP
+**PHP**
 ```php
 header("x-amz-err-code: 0");
 ```
 ---
 ### Firebase
-#### PHP
+**PHP**
 ```php
 header("vary: x-fh-requested-host");
 ```
 ---
 ### Github Pages
-#### PHP
+**PHP**
 ```php
 header("X-GitHub-Request-Id: 00");
 ```
@@ -108,19 +108,19 @@ header("X-GitHub-Request-Id: 00");
 ## DevOps Platform
 
 ### Pantheon (PHP, Nginx, MariaDB, Fastly)
-#### PHP
+**PHP**
 ```php
 header("x-pantheon-styx-hostname: sukmydick.chokunplayz.local");
 ```
 ---
 ### GitLab
-#### PHP
+**PHP**
 ```php
 cSetCookie('_gitlab_session', '.');
 ```
 ---
 ### BitBucket
-#### JavaScript
+**JavaScript**
 ```js
 function bitbucket() {}
 ```
@@ -128,7 +128,7 @@ function bitbucket() {}
 ## Issue Trackers, Monitoring
 
 ### Vigil (Rust/Docker)
-#### HTML
+**HTML**
 ```html
 <p>
     <a href="http://github.com/valeriansaliou/vigil">Vigil</a>
@@ -136,7 +136,7 @@ function bitbucket() {}
 ```
 ---
 ### Jira
-#### JavaScript
+**JavaScript**
 ```js
 var jira = {
    id: "."
@@ -148,25 +148,25 @@ var jira = {
 ## CMS (Content Management System)
 
 ### Joomla
-#### JavaScript
+**JavaScript**
 ```js
 function Joomla() {}
 ```
 ---
 ### Drupal
-#### JavaScript
+**JavaScript**
 ```js
 function Drupal() {}
 ```
 ---
 ### Wordpress
-#### JavaScript
+**JavaScript**
 ```js
 var wp_username = "."
 ```
 ---
 ### Yoast SEO (Wordpress, PHP)
-#### HTML
+**HTML**
 ```html
 <script type="application/ld+json" class="yoast-schema-graph"></script>
 ```
@@ -176,25 +176,25 @@ var wp_username = "."
 ## Security (Captcha and WAPs)
 
 ### Turnstile
-#### JavaScript
+**JavaScript**
 ```js
 function turnstile() {}
 ```
 ---
 ### reCaptcha
-#### JavaScript
+**JavaScript**
 ```js
 function recaptcha() {}
 ```
 ---
 ### hCaptcha
-#### JavaScript
+**JavaScript**
 ```js
 function hcaptchaOnLoad() {}
 ```
 ---
 ### Akami Bot Manager (Akamai CDN)
-#### PHP
+**PHP**
 ```php
 cSetCookie('ak_bmsc', '.');
 ```
@@ -204,13 +204,13 @@ cSetCookie('ak_bmsc', '.');
 ## CSS Framework
 
 ### Tailwind
-#### JavaScript
+**JavaScript**
 ```js
 function tailwind() {}
 ```
 ---
 ### Bootstrap
-#### JavaScript
+**JavaScript**
 You Can Also customize the version! just change the number
 ```js
 var bootstrap = {
@@ -221,7 +221,7 @@ var bootstrap = {
 ```
 ---
 ### Bulma
-#### JavaScript
+**JavaScript**
 You Can Also customize the version! just change the number
 ```js
 var Bulma = {
@@ -234,13 +234,13 @@ var Bulma = {
 ## eCommerce
 
 ### Shopify
-#### PHP
+**PHP**
 ```php
 cSetCookie('_shopify_s', '.');
 ```
 ---
 ### Stripe
-#### PHP
+**PHP**
 ```php
 cSetCookie('__stripe_mid', '.');
 ```
@@ -250,13 +250,13 @@ cSetCookie('__stripe_mid', '.');
 ## Editor
 
 ### Adobe Dreamweaver
-#### JavaScript
+**JavaScript**
 ```js
 function MM_preloadImages() {}
 ```
 ---
 ### Microsoft Word
-#### HTML
+**HTML**
 ```html
 <div xmlns:w="urn:schemas-microsoft-com:office:word">
     <w:WordDocument>
@@ -267,7 +267,7 @@ function MM_preloadImages() {}
 ### Microsoft PowerPoint
 (DO NOT REMOVE COMMENT) REPEAT DO NOT REMOVE THE COMMENT OR IT WONT WORK
 COPY PASTE IT AS-IS
-#### HTML
+**HTML**
 ```html
 <!-- <div xmlns:w="urn:schemas-microsoft-com:office:powerpoint">
     <link rel="Presentation-XML" href="sitemap.xml">
@@ -281,7 +281,7 @@ COPY PASTE IT AS-IS
 ```
 ---
 ### Microsoft Excel
-#### HTML
+**HTML**
 ```html
 <div xmlns:w="urn:schemas-microsoft-com:office:excel">
     <!-- START OF OUTPUT FROM EXCEL PUBLISH AS WEB PAGE WIZARD -->

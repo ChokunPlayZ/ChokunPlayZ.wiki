@@ -17,6 +17,9 @@ function cSetCookie($name, $value)
 ```php
 header("X-Powered-By: Next.js");
 ```
+```js
+var __NEXT_DATA__ = ""
+```
 
 ### Amazon AWS
 ```php

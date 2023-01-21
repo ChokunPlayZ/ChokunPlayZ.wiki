@@ -1,3 +1,174 @@
 # Welcome To Chokun's Wappalizer Spoof
 
-this will guide you to add technology to your website
+## PHP Section
+### ChokunPlayZ "cSetCookie" Func
+```php
+function cSetCookie($name, $value)
+{
+    if (!isset($_COOKIE[$name])) {
+        setcookie($name, $value, time() + (86400 * 30), "/");
+    }
+}
+```
+### Next.js
+```php
+header("X-Powered-By: Next.js");
+```
+### Amazon AWS
+```php
+header("x-amz-err-code: 0");
+```
+### Firebase
+```php
+header("vary: x-fh-requested-host");
+```
+### Github Pages
+```php
+header("X-GitHub-Request-Id: 00");
+```
+### Pantheon (PHP, Nginx, MariaDB, Fastly)
+```php
+header("x-pantheon-styx-hostname: sukmydick.chokunplayz.local");
+```
+### Laravel
+```php
+cSetCookie('laravel_session', 'PHP NO1');
+```
+### Codeignator
+```php
+cSetCookie('ci_session', 'PHP NO1');
+```
+### ASP.NET
+```php
+cSetCookie('ASP.NET_SessionId', 'DOTNETSUCKS');
+```
+### Java
+```php
+cSetCookie('JSESSIONID', '.');
+```
+### GitLab
+```php
+cSetCookie('_gitlab_session', '.');
+```
+### Shopify
+```php
+cSetCookie('_shopify_s', '.');
+```
+### Stripe
+```php
+cSetCookie('__stripe_mid', '.');
+```
+### Akami Bot Manager (Akamai CDN)
+```php
+cSetCookie('ak_bmsc', '.');
+```
+## JS Section
+### Adobe Dreamweaver
+```js
+function MM_preloadImages() {}
+```
+### Nuxt.js
+```js
+function $nuxt() {}
+```
+### Ruby On Rails
+```js
+function ReactOnRails() {}
+```
+### Joomla
+```js
+function Joomla() {}
+```
+### Turnstile
+```js
+function turnstile() {}
+```
+### reCaptcha
+```js
+function recaptcha() {}
+```
+### hCaptcha
+```js
+function hcaptchaOnLoad() {}
+```
+### Tailwind
+```js
+function tailwind() {}
+```
+### Bootstrap
+```js
+var bootstrap = {
+    Alert: {
+        VERSION: "0"
+    }
+}
+```
+### Bulma
+```js
+var Bulma = {
+    VERSION: "version: 0"
+}
+```
+### Drupal
+```js
+function Drupal() {}
+```
+### Meteor and MongoDB
+```js
+function Meteor() {}
+```
+### BitBucket
+```js
+function bitbucket() {}
+```
+### Jira
+```js
+var jira = {
+   id: "."
+}
+```
+### Angular
+```js
+var ng = {
+    coreTokens: "",
+    probe: ""
+}
+```
+## HTML Section
+
+### Microsoft Word
+```html
+<div xmlns:w="urn:schemas-microsoft-com:office:word">
+    <w:WordDocument>
+    <div page="WordSection1"></div>
+</div>
+```
+
+### Microsoft PowerPoint (DO NOT REMOVE COMMENT)
+```html
+<!-- <div xmlns:w="urn:schemas-microsoft-com:office:powerpoint">
+    <link rel="Presentation-XML" href="sitemap.xml">
+    <o:PresentationFormat>
+    </o:PresentationFormat>
+    <o:Slides>
+        slider
+    </o:Slides>
+    <o:Version>1<o:Version>
+</div> -->
+```
+
+### Microsoft Excel
+```html
+<div xmlns:w="urn:schemas-microsoft-com:office:excel">
+    <!-- START OF OUTPUT FROM EXCEL PUBLISH AS WEB PAGE WIZARD -->
+    <!-- END OF OUTPUT FROM EXCEL PUBLISH AS WEB PAGE WIZARD -->
+    <div x:publishsource="Excel"></div>
+</div>
+```
+
+### Vigil (Rust/Docker)
+```html
+<p>
+    <a href="http://github.com/valeriansaliou/vigil">Vigil</a>
+</p>
+```

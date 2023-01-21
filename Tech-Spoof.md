@@ -45,25 +45,28 @@ var __NEXT_DATA__ = ""
 ```php
 cSetCookie('laravel_session', 'PHP NO1');
 ```
+---
 
 ### Codeignator
 #### PHP
 ```php
 cSetCookie('ci_session', 'PHP NO1');
 ```
+---
 
 ### ASP.NET
 #### PHP
 ```php
 cSetCookie('ASP.NET_SessionId', 'DOTNETSUCKS');
 ```
+---
 
 ### Ruby On Rails
 #### JavaScript
 ```js
 function ReactOnRails() {}
 ```
-
+---
 ### Angular
 #### JavaScript
 ```js
@@ -72,13 +75,12 @@ var ng = {
     probe: ""
 }
 ```
-
+---
 ### Meteor and MongoDB
 #### JavaScript
 ```js
 function Meteor() {}
 ```
-
 ***
 
 ## PaaS (Platform as a Service)
@@ -88,13 +90,13 @@ function Meteor() {}
 ```php
 header("x-amz-err-code: 0");
 ```
-
+---
 ### Firebase
 #### PHP
 ```php
 header("vary: x-fh-requested-host");
 ```
-
+---
 ### Github Pages
 #### PHP
 ```php
@@ -110,19 +112,19 @@ header("X-GitHub-Request-Id: 00");
 ```php
 header("x-pantheon-styx-hostname: sukmydick.chokunplayz.local");
 ```
-
+---
 ### GitLab
 #### PHP
 ```php
 cSetCookie('_gitlab_session', '.');
 ```
-
+---
 ### BitBucket
 #### JavaScript
 ```js
 function bitbucket() {}
 ```
-
+---
 ## Issue Trackers, Monitoring
 
 ### Vigil (Rust/Docker)
@@ -132,7 +134,7 @@ function bitbucket() {}
     <a href="http://github.com/valeriansaliou/vigil">Vigil</a>
 </p>
 ```
-
+---
 ### Jira
 #### JavaScript
 ```js
@@ -150,24 +152,26 @@ var jira = {
 ```js
 function Joomla() {}
 ```
-
+---
 ### Drupal
 #### JavaScript
 ```js
 function Drupal() {}
 ```
-
+---
 ### Wordpress
 #### JavaScript
 ```js
 var wp_username = "."
 ```
-
+---
 ### Yoast SEO (Wordpress, PHP)
 #### HTML
 ```html
 <script type="application/ld+json" class="yoast-schema-graph"></script>
 ```
+
+***
 
 ## Security (Captcha and WAPs)
 
@@ -176,24 +180,26 @@ var wp_username = "."
 ```js
 function turnstile() {}
 ```
-
+---
 ### reCaptcha
 #### JavaScript
 ```js
 function recaptcha() {}
 ```
-
+---
 ### hCaptcha
 #### JavaScript
 ```js
 function hcaptchaOnLoad() {}
 ```
-
+---
 ### Akami Bot Manager (Akamai CDN)
 #### PHP
 ```php
 cSetCookie('ak_bmsc', '.');
 ```
+
+***
 
 ## CSS Framework
 
@@ -202,7 +208,7 @@ cSetCookie('ak_bmsc', '.');
 ```js
 function tailwind() {}
 ```
-
+---
 ### Bootstrap
 #### JavaScript
 You Can Also customize the version! just change the number
@@ -213,7 +219,7 @@ var bootstrap = {
     }
 }
 ```
-
+---
 ### Bulma
 #### JavaScript
 You Can Also customize the version! just change the number
@@ -232,7 +238,7 @@ var Bulma = {
 ```php
 cSetCookie('_shopify_s', '.');
 ```
-
+---
 ### Stripe
 #### PHP
 ```php
@@ -248,7 +254,7 @@ cSetCookie('__stripe_mid', '.');
 ```js
 function MM_preloadImages() {}
 ```
-
+---
 ### Microsoft Word
 #### HTML
 ```html
@@ -257,7 +263,7 @@ function MM_preloadImages() {}
     <div page="WordSection1"></div>
 </div>
 ```
-
+---
 ### Microsoft PowerPoint
 (DO NOT REMOVE COMMENT) REPEAT DO NOT REMOVE THE COMMENT OR IT WONT WORK
 COPY PASTE IT AS-IS
@@ -273,7 +279,7 @@ COPY PASTE IT AS-IS
     <o:Version>1<o:Version>
 </div> -->
 ```
-
+---
 ### Microsoft Excel
 #### HTML
 ```html

@@ -1,6 +1,8 @@
 # Welcome To Chokun's Wappalizer Spoof
 
-## PHP Section
+***
+
+## PHP
 ### ChokunPlayZ "cSetCookie" Func
 ```php
 function cSetCookie($name, $value)
